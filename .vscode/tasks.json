@@ -1,0 +1,35 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Build PCMonitoring Release",
+			"type": "shell",
+			"command": "dotnet",
+			"args": [
+				"build",
+				".\\PCMonitoring.csproj",
+				"-c",
+				"Release"
+			],
+			"isBackground": false,
+			"problemMatcher": [
+				"$msCompile"
+			],
+			"group": "build"
+		},
+		{
+			"label": "Run PCMonitoring as administrator",
+			"type": "shell",
+			"command": "powershell.exe",
+			"args": [
+				"-NoProfile",
+				"-Command",
+				"Start-Process -FilePath '${workspaceFolder}\\bin\\Release\\net10.0-windows\\PCMonitoring.exe' -Verb RunAs"
+			],
+			"dependsOn": "Build PCMonitoring Release",
+			"dependsOrder": "sequence",
+			"isBackground": false,
+			"problemMatcher": []
+		}
+	]
+}

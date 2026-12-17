@@ -9,18 +9,15 @@ Windows security status.
   the detected hardware.
 - Wi-Fi and Ethernet link statistics and live download/upload graphs.
 - Local network device and connection views, plus inbound IPv4 ping alerts.
-- Optional NETGEAR Nighthawk router client lists, including RAX50/RAX50v2
-  firmware that supports the attached-device SOAP API. The scanner tries the
-  router's HTTP/HTTPS SOAP endpoint and falls back to the legacy client-list
+- The scanner tries the router's HTTP/HTTPS SOAP endpoint and falls back to the legacy client-list
   response when needed.
 - Windows Security status and Microsoft Defender scan controls.
 - On-demand webcam preview inside the dashboard. The app does not record or
   save webcam video.
-- Publishes CPU/GPU temperatures and Wi-Fi/Ethernet traffic rates for the local
-  voice assistant at `%LOCALAPPDATA%\PCMonitoring\assistant-telemetry.json`.
+- Publishes CPU/GPU temperatures and Wi-Fi/Ethernet traffic rates
   The snapshot does not contain connection endpoints, process lists, or
   credentials.
-- Resizable, movable dashboard panels with a cyberpunk-inspired theme.
+- Resizable, movable dashboard panels
 
 Hardware readings depend on device and driver support. The network graph samples
 one selected Wi-Fi adapter and one selected Ethernet adapter.
